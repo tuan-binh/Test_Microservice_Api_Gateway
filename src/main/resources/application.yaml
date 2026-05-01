@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: api-gateway
+
+# port
+server:
+  port: 8080
+
+# Bổ sung cấu hình Eureka Client
+eureka:
+  client:
+    register-with-eureka: true
+    fetch-registry: true
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
+  # Sử dụng địa chỉ IP để đăng ký thay vì hostname (rất hữu ích khi deploy lên các môi trường như Docker/Kubernetes)
+  instance:
+    prefer-ip-address: true
